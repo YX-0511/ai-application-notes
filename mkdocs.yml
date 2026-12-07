@@ -1,9 +1,11 @@
 site_name: 人工智能应用笔记
 site_description: 记录、整理与分享人工智能应用相关的笔记、提示词、工具与实践
 site_author: AI Notes
-site_url: ""
+site_url: https://yx-0511.github.io/ai-application-notes/
 
-repo_name: 人工智能应用笔记
+repo_name: YX-0511/ai-application-notes
+repo_url: https://github.com/YX-0511/ai-application-notes
+edit_uri: edit/main/docs/
 
 theme:
   name: material
