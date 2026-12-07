@@ -1,0 +1,66 @@
+site_name: 人工智能应用笔记
+site_description: 记录、整理与分享人工智能应用相关的笔记、提示词、工具与实践
+site_author: AI Notes
+site_url: ""
+
+repo_name: 人工智能应用笔记
+
+theme:
+  name: material
+  language: zh
+  icon:
+    logo: material/robot
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - 首页: index.md
+  - 使用指南:
+      - 如何记录笔记: guide/how-to.md
+      - 笔记模板: guide/template.md
+  - 笔记:
+      - 提示词工程: notes/prompt-engineering.md
+      - 模型与工具: notes/models-and-tools.md
+      - 应用案例: notes/use-cases.md
+      - 学习资源: notes/resources.md
