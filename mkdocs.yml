@@ -38,6 +38,9 @@ theme:
         icon: material/brightness-4
         name: 切换到浅色模式
 
+extra_css:
+  - stylesheets/extra.css
+
 plugins:
   - search
 
@@ -58,15 +61,16 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
-  - 使用指南:
-      - 如何记录笔记: guide/how-to.md
-      - 笔记模板: guide/template.md
   - 课程笔记:
       - 第一课·认识 AI 与常见模型: notes/lesson-01-knowing-ai.md
       - 第二课·DeepSeek 与 Codex: notes/lesson-02-deepseek-codex-github.md
       - 第三课·GitHub 与 Skills: notes/lesson-03-github-skills.md
-  - 笔记:
+  - 成果展示: showcase.md
+  - 专题笔记:
       - 提示词工程: notes/prompt-engineering.md
       - 模型与工具: notes/models-and-tools.md
       - 应用案例: notes/use-cases.md
       - 学习资源: notes/resources.md
+  - 使用指南:
+      - 如何记录笔记: guide/how-to.md
+      - 笔记模板: guide/template.md
