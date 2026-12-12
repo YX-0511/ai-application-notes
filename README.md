@@ -1,10 +1,19 @@
 # 人工智能应用笔记
 
-一个用来记录、整理和分享人工智能应用相关笔记的网站，基于 MkDocs Material 构建，并自动部署到 GitHub Pages。
+> 记录、整理与分享 AI 相关笔记的网站，基于 MkDocs Material 构建，推送到 `main` 后自动部署到 GitHub Pages。
 
-## 网站地址
+## 🌐 打开在线笔记
 
-部署完成后访问：`https://<用户名>.github.io/<仓库名>/`
+**[👉 进入在线笔记网站](https://yx-0511.github.io/ai-application-notes/)**
+
+## 快捷入口
+
+| 内容 | 在线查看 |
+| --- | --- |
+| 第一课 · 认识 AI 与常见模型 | [打开](https://yx-0511.github.io/ai-application-notes/notes/lesson-01-knowing-ai/) |
+| 第二课 · DeepSeek 与 Codex、GitHub 作业与手账网站 | [打开](https://yx-0511.github.io/ai-application-notes/notes/lesson-02-deepseek-codex-github/) |
+| 第三课 · GitHub 仓库与 AI Skills | [打开](https://yx-0511.github.io/ai-application-notes/notes/lesson-03-github-skills/) |
+| 🎂 生日贺卡制作器（第二课成果） | [打开](https://yx-0511.github.io/ai-application-notes/birthday-card/) |
 
 ## 如何新增笔记
 
