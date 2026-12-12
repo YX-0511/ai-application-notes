@@ -32,6 +32,14 @@
 - 在 `docs/notes/` 下新建一个 Markdown 文件，写一段手账内容，提交后查看网站更新。
 - 访问 `https://yx-0511.github.io/ai-application-notes/` 确认页面能正常展示。
 
+## 成果：生日贺卡制作网站
+
+把这一课学到的「AI + 网站搭建」能力用起来，做了一个**生日贺卡制作器**：填写收卡人、祝福语和落款，选择主题，实时预览，并下载成高清图片。
+
+<a class="md-button md-button--primary" href="../../birthday-card/index.html" target="_blank" rel="noopener">🎂 打开生日贺卡制作器</a>
+
+> 这个页面用 HTML + Canvas 实现，不依赖外部库。输入内容会实时渲染到贺卡上，点「下载贺卡 PNG」可以保存一张 1800×2400 的图片，适合发微信或打印。
+
 ## 我的小结
 
 - 学会了让 DeepSeek 与 Codex 分工协作：DeepSeek 出思路，Codex 动手做。
